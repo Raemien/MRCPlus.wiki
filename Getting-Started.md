@@ -46,7 +46,7 @@ Right click on the "Oculus MRC" source and click 'Properties'. This panel is use
 
 ![OBS Right-click Menu](https://user-images.githubusercontent.com/39755457/121800590-fbf8c280-cc86-11eb-8e80-9357597cf6dd.png)
 
-Before connecting to your Quest, you will need to find your Quest's local IP address. Beginning with `192.168`, it is the same string of numbers used when connecting to BMBF.
+Before connecting to your Quest, you will need to find your Quest's local IP address. Usually starting with `192.168`, it is the same series of numbers used when connecting to BMBF. If you're unsure, run the Quest app and take note of the numbers on-screen.
 
 Once you've found your IP, paste it into the panel. **Leave the port at its default value!**
 
