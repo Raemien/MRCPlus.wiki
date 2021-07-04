@@ -5,9 +5,9 @@ Check that the Quest's IP address and port are correctly defined in OBS.
 If everything seems correct, you may need to restart your game or headset. This is a fairly common issue with MRC intergration.
 
 ## OBS isn't capturing any audio
-Recent releases of OBS seem to struggle with recording sound data from the MRC plugin. 
+Recent releases of OBS seem to struggle with recording sound data from the MRC plugin.
 
-One workaround involves mirroring the 'Oculus MRC' source to another audio device, then capturing the device's output.
+[Follow this guide for a workaround.](https://github.com/Raemien/MRCPlus/wiki/OBS-Audio-Fix)
 
 ## Low framerate
 
