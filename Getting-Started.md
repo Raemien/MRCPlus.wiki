@@ -59,4 +59,4 @@ Once everything is ready, go back to the OBS properties panel and click "Connect
 ## Help! OBS is not recording any audio.
 **Okay, maybe my last statement was a little optimistic.**
 
-Recent releases of OBS can run into issues recording MRC sound data, even if it shows up in the audio mixer. While it is unknown what causes this issue, I've included a workaround in [this guide.](https://github.com/Raemien/MRCPlus/wiki/Common-Issues#obs-isnt-capturing-any-audio)
+Recent releases of OBS can run into issues recording MRC sound data, even if it shows up in the audio mixer. While it is unknown what causes this issue, I've included a workaround in [this guide.](https://github.com/Raemien/MRCPlus/wiki/OBS-Audio-Fix)
