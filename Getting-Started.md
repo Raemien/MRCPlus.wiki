@@ -7,7 +7,7 @@ While setup can be complicated, this guide details all necessary instructions.
 Quest content creation using the MRC camera system requires a fair amount of preparation.
 
 Before continuing, you'll need to install the following:
-- [OBS Studio](https://obsproject.com/)
+- [OBS Studio](https://github.com/obsproject/obs-studio/releases/download/24.0.3/OBS-Studio-24.0.3-Full-Installer-x64.exe)
 - [Oculus's MRC setup application](https://developer.oculus.com/downloads/package/mixed-reality-capture-tools/)
 - [MRC Quest App](https://www.oculus.com/experiences/quest/2532132800176262/)
 
@@ -19,7 +19,7 @@ Open the [Mixed Reality Capture app](https://www.oculus.com/experiences/quest/25
 Select "Create new calibration". Note that you do not need a real webcam to complete the setup. Unless you have an actual green-screen setup, you can skip past the calibration step using the right controller's trigger.
 
 ### Important!
-Once you reach the "Calibration Complete" window, you will need to download the OBS plugin. Make sure you click 'Install', else you will not be able to use MRC.
+Once you reach the "Calibration Complete" window, you will need to download the OBS plugin. Make sure you click 'Install', else you will not be able to use MRC. If prompted, you may want to downgrade to an older version of OBS to avoid issues.
 
 ![MRC Setup Window](https://user-images.githubusercontent.com/39755457/121799272-39595200-cc7f-11eb-88b3-592bbc9e9396.png)
 
