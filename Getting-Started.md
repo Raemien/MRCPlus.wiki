@@ -56,7 +56,7 @@ Finally, launch Beat Saber and enable MRCPlus. You may need to restart your game
 
 Once everything is ready, go back to the OBS properties panel and click "Connect to MRC-enabled game". If you can see your game, everything is ready to go!
 
-## Help! OBS is not recording any audio.
+## Help! OBS's audio is stuttering/not working
 **Okay, maybe my last statement was a little optimistic.**
 
 Recent releases of OBS can run into issues recording MRC sound data, even if it shows up in the audio mixer. While it is unknown what causes this issue, I've included a workaround in [this guide.](https://github.com/Raemien/MRCPlus/wiki/OBS-Audio-Fix)
