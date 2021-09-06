@@ -54,7 +54,7 @@ Once you've found your IP, paste it into the panel. **Leave the port at its defa
 
 Finally, launch Beat Saber and enable MRCPlus. You may need to restart your game for MRC to fully activate.
 
-Once everything is ready, go back to the OBS properties panel and click "Connect to MRC-enabled game". If you can see your game, everything is ready to go!
+Once everything is ready, go back to the OBS properties panel and click "Connect to MRC-enabled game". If you can see your game, everything is almost ready to go! Before you continue, please look at the next section on troubleshooting audio issues.
 
 ## Help! OBS's audio is stuttering/not working
 **Okay, maybe my last statement was a little optimistic.**
