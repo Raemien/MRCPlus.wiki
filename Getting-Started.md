@@ -1,3 +1,7 @@
+
+## Major changes ahead!
+_MRCPlus is undergoing major improvements to the streaming experience, along with a brand-new OBS plugin optimized for Beat Saber. The mod will remain backwards-compatible with Oculus's offical MRC software, though some features such as gamma correction and streaming over USB may not be avaliable. Be sure to upgrade to the modified plugin once it releases!_
+
 ## Introduction
 MRCPlus is intended as a recording/streaming tool for Quest content creators.
 It creates a camera view with increased FOV and smoothing, then streams it to your PC over the network.
